@@ -1,9 +1,6 @@
 package com.Autotodo.E_commerce.model;
 
-import jakarta.persistence.Entity;
-import jakarta.persistence.GeneratedValue;
-import jakarta.persistence.GenerationType;
-import jakarta.persistence.Id;
+import jakarta.persistence.*;
 import lombok.Builder;
 import lombok.Data;
 
@@ -14,4 +11,15 @@ public class DetalleCompra {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Integer idDetalleCompra;
+    private Integer cantidad;
+    private Double precioUnitario;
+    private Double subtotal;
+
+    @ManyToOne
+    @JoinColumn(name = "idProducto")
+    private Producto producto;
+
+    @ManyToOne
+    @JoinColumn(name = "idCompra")
+    private Compra compra;
 }

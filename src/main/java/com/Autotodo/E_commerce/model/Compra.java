@@ -1,13 +1,11 @@
 package com.Autotodo.E_commerce.model;
 
-import jakarta.persistence.Entity;
-import jakarta.persistence.GeneratedValue;
-import jakarta.persistence.GenerationType;
-import jakarta.persistence.Id;
+import jakarta.persistence.*;
 import lombok.Builder;
 import lombok.Data;
 
 import java.time.LocalDateTime;
+import java.util.List;
 
 @Entity
 @Data
@@ -18,7 +16,13 @@ public class Compra {
     private Integer idCompra;
     private LocalDateTime fecha;
     private Double subtotal;
-    private
+    private Double impuesto;
+    private Double total;
 
+    @ManyToOne
+    @JoinColumn(name = "idProveedor")
     private Proveedor proveedor;
+
+    @OneToMany(mappedBy = "compra")
+    private List<DetalleCompra> listaDetallesCompra;
 }
