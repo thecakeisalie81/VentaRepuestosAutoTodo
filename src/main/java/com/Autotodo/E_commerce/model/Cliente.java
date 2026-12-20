@@ -17,8 +17,13 @@ public class Cliente {
     private String cedula;
     private String telefono;
     private String correoElectronico;
+    private String password;
     private String direccion;
 
     @OneToMany(mappedBy = "usuario")
     private List<Venta> listaVentas;
+
+    @OneToOne
+    @JoinColumn(name = "idCarrito")
+    private Carrito carrito;
 }

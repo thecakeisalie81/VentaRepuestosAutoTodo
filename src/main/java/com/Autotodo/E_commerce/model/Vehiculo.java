@@ -14,6 +14,7 @@ public class Vehiculo {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Integer idVehiculo;
     private String nombreVehiculo;
+    private Integer anio;
 
     @ManyToMany(mappedBy = "vehiculosCompatibles")
     private List<Producto> repuestosCompatibles;
