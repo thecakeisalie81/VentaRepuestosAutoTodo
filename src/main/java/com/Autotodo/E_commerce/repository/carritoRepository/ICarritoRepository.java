@@ -1,4 +1,4 @@
-package com.Autotodo.E_commerce.repository;
+package com.Autotodo.E_commerce.repository.carritoRepository;
 
 import com.Autotodo.E_commerce.model.carrito.Carrito;
 import org.springframework.data.jpa.repository.JpaRepository;
