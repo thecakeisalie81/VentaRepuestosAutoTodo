@@ -1,9 +1,7 @@
 package com.Autotodo.E_commerce.model.movimiento;
 
-import jakarta.persistence.Entity;
-import jakarta.persistence.GeneratedValue;
-import jakarta.persistence.GenerationType;
-import jakarta.persistence.Id;
+import com.Autotodo.E_commerce.model.producto.Producto;
+import jakarta.persistence.*;
 import lombok.Builder;
 import lombok.Data;
 
@@ -19,4 +17,8 @@ public class MovimientoInventario {
     private MovimientoEnum tipoMovimiento;
     private String descripcion;
     private LocalDateTime fecha;
+
+    @ManyToOne
+    @JoinColumn(name = "producto", referencedColumnName = "idProducto")
+    private Producto producto;
 }

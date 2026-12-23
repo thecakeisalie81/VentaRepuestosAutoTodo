@@ -5,6 +5,7 @@ import jakarta.persistence.*;
 import lombok.Builder;
 import lombok.Data;
 
+import java.math.BigDecimal;
 import java.time.LocalDateTime;
 import java.util.List;
 
@@ -16,9 +17,6 @@ public class Compra {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Integer idCompra;
     private LocalDateTime fecha;
-    private Double subtotal;
-    private Double impuesto;
-    private Double total;
 
     @ManyToOne
     @JoinColumn(name = "idProveedor")
@@ -26,4 +24,10 @@ public class Compra {
 
     @OneToMany(mappedBy = "compra")
     private List<DetalleCompra> listaDetallesCompra;
+
+    public BigDecimal getTotal() {
+        return listaDetallesCompra.stream()
+                .map(DetalleCompra::calcularSubtotal)
+                .reduce(BigDecimal.ZERO, BigDecimal::add);
+    }
 }

@@ -5,6 +5,8 @@ import jakarta.persistence.*;
 import lombok.Builder;
 import lombok.Data;
 
+import java.math.BigDecimal;
+
 @Entity
 @Data
 @Builder
@@ -13,8 +15,7 @@ public class DetalleCompra {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Integer idDetalleCompra;
     private Integer cantidad;
-    private Double precioUnitario;
-    private Double subtotal;
+    private BigDecimal precioUnitario;
 
     @ManyToOne
     @JoinColumn(name = "idProducto")
@@ -23,4 +24,8 @@ public class DetalleCompra {
     @ManyToOne
     @JoinColumn(name = "idCompra")
     private Compra compra;
+
+    public BigDecimal calcularSubtotal(){
+        return precioUnitario.multiply(BigDecimal.valueOf(cantidad));
+    }
 }
