@@ -1,6 +1,7 @@
 package com.Autotodo.E_commerce.model.usuarios;
 
 
+import com.Autotodo.E_commerce.model.carrito.Carrito;
 import jakarta.persistence.*;
 import lombok.Data;
 
@@ -16,4 +17,8 @@ public class Persona {
     private String correoElectronico;
     private String password;
     private String direccion;
+
+    @OneToOne
+    @JoinColumn(name = "idCarrito")
+    private Carrito carrito;
 }

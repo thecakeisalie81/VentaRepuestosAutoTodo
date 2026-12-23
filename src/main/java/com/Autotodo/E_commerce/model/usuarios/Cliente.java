@@ -17,8 +17,4 @@ public class Cliente extends Persona{
 
     @OneToMany(mappedBy = "usuario")
     private List<Venta> listaVentas;
-
-    @OneToOne
-    @JoinColumn(name = "idCarrito")
-    private Carrito carrito;
 }
