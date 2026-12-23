@@ -6,8 +6,7 @@ import lombok.Data;
 @Data
 @Builder
 public class CarritoDetalleRegistroDTO {
-    private Double subtotal;
-    private Integer cantidad;
     private Integer carritoId;
     private Integer productoId;
+    private Integer cantidad;
 }

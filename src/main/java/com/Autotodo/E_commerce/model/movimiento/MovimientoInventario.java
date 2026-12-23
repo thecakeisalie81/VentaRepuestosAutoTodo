@@ -7,6 +7,8 @@ import jakarta.persistence.Id;
 import lombok.Builder;
 import lombok.Data;
 
+import java.time.LocalDateTime;
+
 @Entity
 @Data
 @Builder
@@ -16,4 +18,5 @@ public class MovimientoInventario {
     private Integer idMovimiento;
     private MovimientoEnum tipoMovimiento;
     private String descripcion;
+    private LocalDateTime fecha;
 }
