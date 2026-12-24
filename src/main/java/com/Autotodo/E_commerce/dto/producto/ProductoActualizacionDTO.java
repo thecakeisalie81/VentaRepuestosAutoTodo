@@ -1,5 +1,6 @@
 package com.Autotodo.E_commerce.dto.producto;
 
+import java.math.BigDecimal;
 import java.util.List;
 
 public class ProductoActualizacionDTO {
@@ -7,7 +8,7 @@ public class ProductoActualizacionDTO {
     private String codigo;
     private String nombre;
     private String descripcion;
-    private Double precio;
+    private BigDecimal precio;
     private Integer stock;
     private Integer stockMinimo;
     private Integer categoria;

@@ -7,5 +7,4 @@ import lombok.Data;
 @Builder
 public class MarcaRegistroDTO {
     private String nombre;
-    private String descripcion;
 }

@@ -8,5 +8,4 @@ import lombok.Data;
 public class MarcaRespuestaDTO {
     private Integer id;
     private String nombre;
-    private String descripcion;
 }

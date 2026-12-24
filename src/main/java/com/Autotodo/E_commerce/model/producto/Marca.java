@@ -14,7 +14,6 @@ public class Marca {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Integer idMarca;
     private String nombre;
-    private String descripcion;
 
     @OneToMany(mappedBy = "marca")
     private List<Producto> listaProductos;

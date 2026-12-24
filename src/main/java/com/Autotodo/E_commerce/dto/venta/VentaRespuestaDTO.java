@@ -5,14 +5,14 @@ import com.Autotodo.E_commerce.dto.cliente.ClienteRespuestaDTO;
 import com.Autotodo.E_commerce.dto.medotoPago.MetodoPagoRespuesta;
 import com.Autotodo.E_commerce.dto.usuario.UsuarioRespuestaDTO;
 
+import java.math.BigDecimal;
 import java.time.LocalDateTime;
 import java.util.List;
 
 public class VentaRespuestaDTO {
     private Integer id;
     private LocalDateTime fecha;
-    private Double subtotal;
-    private Double impuesto;
+    private BigDecimal total;
     private MetodoPagoRespuesta metodoPago;
     private UsuarioRespuestaDTO usuario;
     private ClienteRespuestaDTO cliente;

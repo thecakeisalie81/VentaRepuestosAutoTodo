@@ -7,7 +7,7 @@ import lombok.Data;
 @Builder
 public class ProveedorRegistroDTO {
     private String nombre;
+    private String cedula;
     private String telefono;
     private String correoElectronico;
-    private String direccion;
 }

@@ -9,4 +9,5 @@ import lombok.Data;
 public class MovimientoRegistroDTO {
     private MovimientoEnum tipoMovimiento;
     private String descripcion;
+    private Integer productoId;
 }

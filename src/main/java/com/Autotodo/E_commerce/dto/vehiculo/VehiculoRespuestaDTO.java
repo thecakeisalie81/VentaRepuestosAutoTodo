@@ -8,5 +8,5 @@ public class VehiculoRespuestaDTO {
     private Integer idVehiculo;
     private String nombreVehiculo;
     private Integer anio;
-    private List<ProductoRespuestaDTO> vehiculosCompatibles;
+    private List<ProductoRespuestaDTO> repuestosCompatibles;
 }

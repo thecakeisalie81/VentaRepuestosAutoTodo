@@ -8,7 +8,7 @@ import lombok.Data;
 public class ProveedorRespuestaDTO {
     private Integer idProveedor;
     private String nombre;
+    private String cedula;
     private String telefono;
     private String correoElectronico;
-    private String direccion;
 }
