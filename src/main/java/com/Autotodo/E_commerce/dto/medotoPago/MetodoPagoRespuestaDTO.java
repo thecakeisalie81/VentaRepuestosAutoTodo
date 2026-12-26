@@ -6,7 +6,7 @@ import lombok.Data;
 
 @Data
 @Builder
-public class MetodoPagoRespuesta {
+public class MetodoPagoRespuestaDTO {
     private Integer id;
     private MetodoPago metodoPago;
     private String descripcion;

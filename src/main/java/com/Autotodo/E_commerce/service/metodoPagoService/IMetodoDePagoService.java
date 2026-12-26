@@ -1,9 +1,9 @@
 package com.Autotodo.E_commerce.service.metodoPagoService;
 
 import com.Autotodo.E_commerce.dto.medotoPago.MetodoPagoRegistroDTO;
-import com.Autotodo.E_commerce.dto.medotoPago.MetodoPagoRespuesta;
+import com.Autotodo.E_commerce.dto.medotoPago.MetodoPagoRespuestaDTO;
 
 public interface IMetodoDePagoService {
-    MetodoPagoRespuesta getMetodoDePago(Integer id);
-    MetodoPagoRespuesta saveMetodoDePago(MetodoPagoRegistroDTO evidenciaPago);
+    MetodoPagoRespuestaDTO getMetodoDePago(Integer id);
+    MetodoPagoRespuestaDTO saveMetodoDePago(MetodoPagoRegistroDTO evidenciaPago);
 }

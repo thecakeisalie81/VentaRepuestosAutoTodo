@@ -3,6 +3,7 @@ package com.Autotodo.E_commerce.dto.producto;
 import com.Autotodo.E_commerce.dto.categoria.CategoriaRespuestaDTO;
 import com.Autotodo.E_commerce.dto.marca.MarcaRespuestaDTO;
 import com.Autotodo.E_commerce.dto.vehiculo.VehiculoRespuestaDTO;
+import com.Autotodo.E_commerce.dto.vehiculo.VehiculoResumenDTO;
 import lombok.Builder;
 import lombok.Data;
 
@@ -19,7 +20,7 @@ public class ProductoRespuestaDTO {
     private BigDecimal precio;
     private Integer stock;
     private Integer stockMinimo;
-    private CategoriaRespuestaDTO categoria;
-    private MarcaRespuestaDTO marca;
-    private List<VehiculoRespuestaDTO> vehiculos;
+    private String categoria;
+    private String marca;
+    private List<VehiculoResumenDTO> vehiculos;
 }
