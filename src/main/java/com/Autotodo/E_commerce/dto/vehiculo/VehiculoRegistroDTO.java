@@ -1,6 +1,9 @@
 package com.Autotodo.E_commerce.dto.vehiculo;
 
+import lombok.Data;
+
+@Data
 public class VehiculoRegistroDTO {
-    private Integer nombre;
+    private String nombre;
     private Integer anio;
 }
