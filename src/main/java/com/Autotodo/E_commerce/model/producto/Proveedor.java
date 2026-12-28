@@ -20,6 +20,11 @@ public class Proveedor {
     private String telefono;
     private String correoElectronico;
 
-    @OneToMany(mappedBy = "proveedor")
+    @ManyToMany
+    @JoinTable(
+            name = "proveedor_producto",
+            joinColumns = @JoinColumn(name = "id_proveedor"),
+            inverseJoinColumns = @JoinColumn(name = "id_producto")
+    )
     private List<Producto> listaProductos;
 }

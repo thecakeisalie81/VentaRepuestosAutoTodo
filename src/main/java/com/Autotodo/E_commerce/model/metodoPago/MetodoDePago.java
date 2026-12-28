@@ -5,5 +5,4 @@ public enum MetodoDePago {
     SINPE_MOVIL,
     TRANSFERENCIA,
     TARJETA
-
 }

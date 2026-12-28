@@ -128,7 +128,7 @@ public class Mapper {
         }
         return MetodoPagoRespuestaDTO.builder()
                 .id(metodoPago.getId())
-                .metodoPago(metodoPago.getMetodoPago())
+                .metodoPago(metodoPago.getMetodoDePago())
                 .descripcion(metodoPago.getDescripcion())
                 .evidencia(metodoPago.getEvidencia())
                 .build();

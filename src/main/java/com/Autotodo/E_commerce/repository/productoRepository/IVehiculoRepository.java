@@ -12,7 +12,7 @@ import java.util.List;
 public interface IVehiculoRepository extends JpaRepository<Vehiculo, Integer> {
     @Query("""
     SELECT v FROM Vehiculo v
-    WHERE (v.nombre IS NULL OR v.nombre = :nombre)
+    WHERE (v.nombreVehiculo IS NULL OR v.nombreVehiculo = :nombre)
     AND (v.anio IS NULL OR v.anio = :anio)
     """)
     List<Vehiculo> findByNombreAndAnio(@Param("nombre") String nombre, @Param("anio")  Integer anio);

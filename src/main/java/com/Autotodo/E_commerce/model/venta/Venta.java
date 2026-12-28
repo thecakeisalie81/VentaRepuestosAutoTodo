@@ -19,6 +19,9 @@ public class Venta {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Integer idVenta;
     private LocalDateTime fecha;
+
+    @OneToOne(cascade = CascadeType.ALL)
+    @JoinColumn(name = "metodo_pago_id", unique = true)
     private MetodoPago metodoPago;
 
     @ManyToOne
